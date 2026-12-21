@@ -55,6 +55,7 @@ These results came from running the shared policy in cases/policy.txt.
 | Buyers can send back unworn products within 30 days. | UNSUPPORTED (0.29) | Only "within" and "day" overlap. The checker misses the paraphrase. |
 | Customers pay return shipping unless their item is damaged. | PARTIAL (0.57) | The general rule and exception appear in different sentences. Only the exception is selected. |
 | Refunds go back to the original payment method. | PARTIAL (0.67) | "go back" means "issued" but shares no words with it. |
+| Customers receive loyalty points for every return. (with "every" as a stopword) | PARTIAL (0.50) | Removing one filler word moved the score from 0.40 to 0.50 and changed the verdict. Short claims make the thresholds fragile. |
 
 ## Where I stopped / what I'd change
 
