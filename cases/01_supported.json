@@ -1,6 +1,6 @@
 {
   "reference_file": "policy.txt",
-  "answer": "Customers may return unused items within 30 days of delivery. A valid receipt is required for all returns. Refunds go back to the original payment method.",
+  "answer": "Within 30 days of delivery, customers may return unused items. A valid receipt is required for all returns. Refunds are issued to the original payment method.",
   "expected_verdicts": [
     "SUPPORTED",
     "SUPPORTED",

@@ -29,8 +29,6 @@ def words(text: str) -> list[str]:
 
 
 def normalize(text: str) -> set[str]:
-    # Treat "go back" as a unit, without dropping "back" everywhere.
-    text = re.sub(r"\bgo back\b", "issued", text.lower())
     tokens = set(words(text)) - STOP - NEGATIONS
     return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss")
             else w for w in tokens}

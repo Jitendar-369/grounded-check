@@ -28,10 +28,10 @@ The API is `from checker import check`, then `check(reference, answer)`.
 ## Tests
 
 Run **`python -m pytest`** with pytest installed. For a fresh Python environment
-with pip access, install and run in one command (including Windows PowerShell):
+with pip access, run this in PowerShell or a POSIX shell.
 
 ```text
-python -c "import subprocess as s, sys; p=[sys.executable,'-m']; s.check_call(p+['pip','install','-r','requirements-dev.txt']); sys.exit(s.call(p+['pytest']))"
+python -m pip install -r requirements-dev.txt; python -m pytest
 ```
 
 Only installation may need network access. One strict xfail records the free returns bug below.
@@ -39,7 +39,7 @@ Only installation may need network access. One strict xfail records the free ret
 ## How it works
 
 - Split at sentence boundaries, newlines and semicolons. Keep clauses joined by "and" together.
-- Lowercase English words, remove common fillers and simplify plurals. One explicit refund vocabulary rule maps "go back" to "issued" for Case 1. Other paraphrases can fail. "Returned" stays distinct from "return".
+- Lowercase English words, remove common fillers and simplify plurals. "Returned" stays distinct from "return".
 - Score each sentence by the fraction of unique claim words it covers. Break ties by matching quantities, then document order. Scores measure coverage, not probability.
 - Keep negation out of the score. For example, "non-refundable" contributes "refundable" and a separate negative flag.
 - At 60% coverage or higher, conflicting values for the same unit or opposite negation flags yield CONTRADICTED. A quantity absent from the evidence otherwise gives UNSUPPORTED. No unit conversion is attempted.
@@ -54,9 +54,9 @@ These results came from running the shared policy in cases/policy.txt.
 | Returns are free. | SUPPORTED (1.00) | "Damaged items qualify for free return shipping." contains both words. The checker misses the condition, even though customers normally pay. |
 | Buyers can send back unworn products within 30 days. | UNSUPPORTED (0.29) | Only "within" and "day" overlap. The checker misses the paraphrase. |
 | Customers pay return shipping unless their item is damaged. | PARTIAL (0.57) | The general rule and exception appear in different sentences. Only the exception is selected. |
+| Refunds go back to the original payment method. | PARTIAL (0.67) | "go back" means "issued" but shares no words with it. |
 
-## Where I stopped
+## Where I stopped / what I'd change
 
 The CLI, five cases and tests are complete. I skipped missing-fact detection.
-With more time I would flag claims that drop a condition from the evidence,
-starting with the damaged-item exception.
+With more time I'd detect when a claim drops a condition from its evidence, as when "Returns are free" matches "Damaged items qualify for free return shipping".
