@@ -7,7 +7,7 @@ PARTIAL_THRESHOLD = 0.5  # At least half of the content has evidence.
 CONTRADICTION_THRESHOLD = 0.6  # Avoid comparing unrelated policies.
 
 NEGATIONS = {"not", "no", "never", "cannot", "non"}
-STOP = set("a an the is are was were be to of for by in on and their can may get receive every".split())
+STOP = set("a an the is are was were be to of for by in on and their can may get receive".split())
 
 
 @dataclass

@@ -16,9 +16,9 @@ SUPPORTED     1.00   Refunds are processed within 7 business days.
 PARTIAL       0.75   Returned items must include their original packaging and warranty certificate.
   Evidence: Returned items must include their original packaging.
   Reason:   Not in evidence: certificate, warranty
-PARTIAL       0.50   Customers receive loyalty points for every return.
+UNSUPPORTED   0.40   Customers receive loyalty points for every return.
   Evidence: Customers may return unused items within 30 days of delivery.
-  Reason:   Not in evidence: loyalty, point
+  Reason:   Not in evidence: every, loyalty, point
 ```
 
 Add `--json` for an array of results. For your own UTF-8 files, pass
