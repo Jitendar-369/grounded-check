@@ -1,0 +1,7 @@
+{
+  "reference_file": "policy.txt",
+  "answer": "The company offers international flight bookings.",
+  "expected_verdicts": [
+    "UNSUPPORTED"
+  ]
+}

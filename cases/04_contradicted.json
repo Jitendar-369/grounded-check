@@ -1,0 +1,8 @@
+{
+  "reference_file": "policy.txt",
+  "answer": "Refunds are processed within 14 business days. Gift cards are refundable.",
+  "expected_verdicts": [
+    "CONTRADICTED",
+    "CONTRADICTED"
+  ]
+}

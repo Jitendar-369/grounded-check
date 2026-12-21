@@ -1,0 +1,9 @@
+{
+  "reference_file": "policy.txt",
+  "answer": "Refunds are processed within 7 business days. Returned items must include their original packaging and warranty certificate. Customers receive loyalty points for every return.",
+  "expected_verdicts": [
+    "SUPPORTED",
+    "PARTIAL",
+    "UNSUPPORTED"
+  ]
+}

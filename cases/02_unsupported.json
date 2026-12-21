@@ -1,0 +1,8 @@
+{
+  "reference_file": "policy.txt",
+  "answer": "Customers receive a $10 store credit for every return. Premium members receive complimentary doorstep pickup.",
+  "expected_verdicts": [
+    "UNSUPPORTED",
+    "UNSUPPORTED"
+  ]
+}
