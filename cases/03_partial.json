@@ -1,6 +1,6 @@
 {
   "reference_file": "policy.txt",
-  "answer": "Refunds are processed within 7 business days. Returned items must include their original packaging and warranty certificate. Customers receive loyalty points for every return.",
+  "answer": "Sale items are eligible for returns. Customers must request a return through their online account and upload photos. The store provides complimentary packing tape.",
   "expected_verdicts": [
     "SUPPORTED",
     "PARTIAL",

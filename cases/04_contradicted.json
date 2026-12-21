@@ -1,6 +1,6 @@
 {
   "reference_file": "policy.txt",
-  "answer": "Refunds are processed within 14 business days. Gift cards are refundable.",
+  "answer": "Customers must report damaged items within 72 hours of delivery. Original delivery charges are refunded.",
   "expected_verdicts": [
     "CONTRADICTED",
     "CONTRADICTED"

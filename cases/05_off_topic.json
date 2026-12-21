@@ -1,6 +1,6 @@
 {
   "reference_file": "policy.txt",
-  "answer": "The company offers international flight bookings.",
+  "answer": "The store offers weekend photography workshops.",
   "expected_verdicts": [
     "UNSUPPORTED"
   ]

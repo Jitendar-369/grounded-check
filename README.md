@@ -10,15 +10,15 @@ From the project root, run `python -m checker --case cases/03_partial.json`.
 ```text
 Verdict       Score  Claim
 ------------------------------------------------------------------------
-SUPPORTED     1.00   Refunds are processed within 7 business days.
-  Evidence: Refunds are processed within 7 business days.
+SUPPORTED     1.00   Sale items are eligible for returns.
+  Evidence: Sale items are eligible for returns.
   Reason:   All content words and quantities match
-PARTIAL       0.75   Returned items must include their original packaging and warranty certificate.
-  Evidence: Returned items must include their original packaging.
-  Reason:   Not in evidence: certificate, warranty
-UNSUPPORTED   0.40   Customers receive loyalty points for every return.
-  Evidence: Customers may return unused items within 30 days of delivery.
-  Reason:   Not in evidence: every, loyalty, point
+PARTIAL       0.78   Customers must request a return through their online account and upload photos.
+  Evidence: Customers must request a return through their online account.
+  Reason:   Not in evidence: photo, upload
+UNSUPPORTED   0.00   The store provides complimentary packing tape.
+  Evidence: (none)
+  Reason:   Not in evidence: complimentary, packing, provide, store, tape
 ```
 
 Add `--json` for an array of results. For your own UTF-8 files, pass
