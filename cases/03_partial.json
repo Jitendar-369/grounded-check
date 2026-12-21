@@ -4,6 +4,6 @@
   "expected_verdicts": [
     "SUPPORTED",
     "PARTIAL",
-    "UNSUPPORTED"
+    "PARTIAL"
   ]
 }
